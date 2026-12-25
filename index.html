@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d18">
+<title>FLAMEFRAGS6565 // GAMING HQ</title>
+<style>
+:root{--bg:#080c16;--panel:#101827;--panel2:#0d1421;--line:#24364b;--cyan:#4de7ff;--blue:#6c8cff;--pink:#ff4d9d;--lime:#c4ff68;--text:#edf5ff;--muted:#92a4bc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#14274a 0,transparent 38%),radial-gradient(ellipse at 90% 20%,#2b1238 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:linear-gradient(rgba(120,180,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(120,180,255,.12) 1px,transparent 1px);background-size:38px 38px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+.wrap{width:min(1100px,calc(100% - 28px));margin:auto;position:relative}.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0 16px;border-bottom:1px solid #ffffff15}.brand{font-weight:900;letter-spacing:.13em;font-size:13px}.brand span{color:var(--cyan)}.live{font-size:11px;color:var(--lime);letter-spacing:.13em}.live:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime);margin-right:8px}
+.hero{padding:42px 0 28px;display:grid;grid-template-columns:1.35fr .65fr;gap:22px;align-items:stretch}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.22em;font-weight:800}.hero h1{font-size:clamp(35px,7vw,68px);line-height:.98;letter-spacing:-.055em;margin:12px 0 14px;text-transform:uppercase}.hero h1 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--cyan);text-shadow:0 0 28px #4de7ff26}.sub{color:var(--muted);max-width:560px;line-height:1.65;font-size:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{border:1px solid var(--line);background:#162338;color:var(--text);padding:11px 15px;border-radius:10px;font-weight:800;font-size:12px;letter-spacing:.05em;cursor:pointer;transition:.18s}.btn:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 8px 26px #4de7ff18}.btn.primary{background:linear-gradient(100deg,#23647e,#354e9e);border-color:#5ce9ff80}.identity{background:linear-gradient(145deg,#17263b,#101421 70%);border:1px solid #4de7ff48;border-radius:18px;padding:21px;position:relative;overflow:hidden;box-shadow:0 0 40px #4de7ff0c}.identity:after{content:"FF";position:absolute;right:-9px;bottom:-45px;font-size:150px;line-height:1;font-weight:1000;color:#ffffff08;letter-spacing:-.12em}.crest{width:64px;height:64px;border-radius:17px;background:linear-gradient(135deg,var(--cyan),#556eff 65%,var(--pink));display:grid;place-items:center;color:#07101b;font-weight:1000;font-size:24px;box-shadow:0 0 30px #4de7ff44}.identity h2{margin:15px 0 4px;font-size:19px;letter-spacing:.04em}.handle{color:var(--cyan);font-size:12px}.tagrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:18px}.tag{border:1px solid #ffffff1a;background:#ffffff08;border-radius:99px;padding:6px 9px;font-size:10px;color:#c7d7e9}
+.section-head{display:flex;align-items:end;justify-content:space-between;margin:22px 0 12px}.section-head h2{font-size:17px;margin:0;letter-spacing:.02em}.section-head small{color:var(--muted);font-size:10px;letter-spacing:.12em}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.panel{background:linear-gradient(145deg,#111d2d,#0c1320);border:1px solid var(--line);border-radius:15px;padding:17px;min-width:0}.statlabel{color:var(--muted);font-size:10px;letter-spacing:.14em}.stat{font-weight:900;font-size:24px;margin-top:8px}.stat span{color:var(--cyan)}.desc{color:var(--muted);font-size:11px;margin-top:4px;line-height:1.5}.mission-list{display:grid;gap:9px}.mission{display:flex;align-items:center;gap:11px;padding:11px;border:1px solid #ffffff12;background:#ffffff05;border-radius:11px}.mission .ico{width:31px;height:31px;display:grid;place-items:center;background:#1a2c40;border-radius:9px;font-size:16px}.mission b{display:block;font-size:12px}.mission small{color:var(--muted);font-size:10px}.xp{margin-left:auto;color:var(--lime);font-weight:900;font-size:11px;white-space:nowrap}
+.game{margin-top:24px}.gamepanel{padding:17px;background:linear-gradient(145deg,#111c2c,#0c1320);border:1px solid #4de7ff55;border-radius:17px;box-shadow:0 0 45px #4de7ff0a}.gamebar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.gamebar h3{margin:0;font-size:16px}.gamebar p{margin:4px 0 0;color:var(--muted);font-size:11px}.scoreline{display:flex;gap:8px}.pill{border:1px solid #ffffff1a;border-radius:9px;padding:8px 11px;font-size:11px;color:var(--muted)}.pill strong{color:var(--text);font-size:14px;margin-left:5px}.arena{height:250px;margin-top:14px;border:1px dashed #3c617d;border-radius:13px;background:radial-gradient(circle at center,#1a2d43,#0a1220 70%);position:relative;overflow:hidden;touch-action:manipulation}.arena:before{content:"CRYSTAL ZONE";position:absolute;inset:0;display:grid;place-items:center;color:#ffffff0b;font-weight:1000;font-size:clamp(25px,6vw,55px);letter-spacing:.08em;pointer-events:none}.target{position:absolute;width:43px;height:43px;border:0;border-radius:12px;background:linear-gradient(135deg,#b8fbff,#4de7ff 45%,#6679ff);box-shadow:0 0 12px #4de7ff,0 0 32px #4de7ff72;transform:rotate(45deg);cursor:pointer;display:none}.target:after{content:"";position:absolute;inset:9px;border:2px solid #15324b;border-radius:5px}.gamecontrols{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}.hint{font-size:10px;color:var(--muted)}.game-message{font-size:12px;color:var(--cyan);font-weight:700;min-height:18px;margin-top:10px}.bottom{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:23px 0 30px;color:#70839c;font-size:10px}.bottom b{color:#b9c9dc;letter-spacing:.1em}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:30px}.grid{grid-template-columns:1fr 1fr}.grid .panel:last-child{grid-column:span 2}.arena{height:230px}}@media(max-width:390px){.grid{grid-template-columns:1fr}.grid .panel:last-child{grid-column:auto}.top{align-items:flex-start}.live{font-size:9px}}
+
+.skin-form{display:grid;grid-template-columns:1fr;gap:8px;margin-top:16px;max-width:520px}.skin-form label,.bedrock-help label{font-size:10px;letter-spacing:.13em;color:var(--cyan);font-weight:800;margin-top:6px}.skin-input{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:10px;background:#081321;color:var(--text);font:inherit;outline:none}.skin-input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #4de7ff18}.skin-form select{color-scheme:dark}.skin-result{display:flex;align-items:center;gap:18px;margin-top:18px;padding:14px;border:1px solid #4de7ff55;border-radius:13px;background:#ffffff06}.skin-preview-wrap{width:112px;height:150px;display:grid;place-items:center;background:radial-gradient(circle,#213c57,#0a1220);border-radius:10px;overflow:hidden}.skin-preview{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}.skin-info{display:grid;gap:8px;min-width:0}.skin-info b{font-size:15px}.skin-info small{color:var(--muted);font-size:11px}.skin-download{display:inline-block;text-decoration:none;text-align:center}.bedrock-help{margin-top:16px;padding:14px;border:1px solid #a68cff66;border-radius:12px;background:#a68cff0b}.bedrock-help p,.skin-note{font-size:11px;line-height:1.55;color:var(--muted)}.bedrock-help .btn{display:inline-block;text-decoration:none;margin:6px 0 12px}.bedrock-help label{display:block}.bedrock-help .skin-input{margin:8px 0}.skin-note{margin-top:14px}@media(max-width:480px){.skin-result{align-items:flex-start}.skin-preview-wrap{width:88px;height:120px;flex-shrink:0}}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><div class="brand">FLAME<span>//</span>HQ</div><div class="live">SYSTEM READY · ONLINE SKIN LOOKUP</div></header>
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">PLAYER PROFILE / 001</div>
+        <h1>ENTER THE<br><em>FLAME ZONE</em></h1>
+        <p class="sub">Dein eigenes kleines Gaming-HQ. Minecraft-Vibes, PvP-Missionen und ein Mini-Game – alles in einer einzigen Datei. Kein Login nötig. Für die Skin-Suche brauchst du Internet.</p>
+        <div class="actions"><button class="btn primary" onclick="document.getElementById('game').scrollIntoView({behavior:'smooth'})">▶ CRYSTAL RUSH STARTEN</button><button class="btn" onclick="copyName()">▣ GAMERNAME KOPIEREN</button></div>
+      </div>
+      <aside class="identity"><div class="crest">FF</div><h2>FLAMEFRAGS6565</h2><div class="handle">YouTube · @linulani123</div><div class="tagrow"><span class="tag">⚔ PvP</span><span class="tag">▦ Fabric</span><span class="tag">◆ Minecraft</span><span class="tag">🔥 Flame Mode</span></div></aside>
+    </section>
+
+    <div class="section-head"><h2>PLAYER LOADOUT</h2><small>PERSONAL COMMAND CENTER</small></div>
+    <section class="grid">
+      <div class="panel"><div class="statlabel">MAIN GAME</div><div class="stat"><span>MC</span> JAVA</div><div class="desc">PojavLauncher · Fabric · 1.21.4</div></div>
+      <div class="panel"><div class="statlabel">COMBAT STYLE</div><div class="stat">⚔ <span>PvP</span></div><div class="desc">Movement, Timing & Crystal-Vibes</div></div>
+      <div class="panel"><div class="statlabel">CURRENT PROJECT</div><div class="stat"><span>FLAME</span> CLIENT</div><div class="desc">Eigene Gaming-Identität und Pack-Ideen</div></div>
+    </section>
+
+    <div class="section-head"><h2>DAILY QUESTS</h2><small>FIKTIVE FUN-MISSIONEN</small></div>
+    <section class="panel mission-list">
+      <div class="mission"><div class="ico">🎯</div><div><b>Crystal Reflex</b><small>Hol dir eine neue Bestzeit im Mini-Game.</small></div><div class="xp">+120 XP</div></div>
+      <div class="mission"><div class="ico">🧱</div><div><b>Builder Brain</b><small>Denk dir eine neue Base-Idee aus.</small></div><div class="xp">+80 XP</div></div>
+      <div class="mission"><div class="ico">📹</div><div><b>Creator Mode</b><small>Sammle eine Idee für dein nächstes Video.</small></div><div class="xp">+100 XP</div></div>
+    </section>
+
+    <section class="game" id="game">
+      <div class="section-head"><h2>MINI-GAME // CRYSTAL RUSH</h2><small>REFLEX TEST</small></div>
+      <div class="gamepanel">
+        <div class="gamebar"><div><h3>⚡ Treffe den Crystal!</h3><p>Tippe den leuchtenden Crystal so oft wie möglich in 20 Sekunden.</p></div><div class="scoreline"><div class="pill">SCORE<strong id="score">0</strong></div><div class="pill">ZEIT<strong id="time">20</strong></div><div class="pill">BEST<strong id="best">0</strong></div></div></div>
+        <div class="arena" id="arena" aria-label="Mini-Spielbereich"><button class="target" id="target" aria-label="Crystal treffen"></button></div>
+        <div class="gamecontrols"><button class="btn primary" id="start">▶ RUN STARTEN</button><button class="btn" id="reset">↻ RESET</button><span class="hint">Tipp: Schnell tippen – der Crystal wechselt ständig seine Position.</span></div>
+        <div class="game-message" id="message">Bereit? Starte deinen Run. 🔥</div>
+      </div>
+    </section>
+  </main>
+
+    <section class="game" id="skins">
+      <div class="section-head"><h2>SKIN DOWNLOADER</h2><small>JAVA / BEDROCK</small></div>
+      <div class="gamepanel">
+        <div class="gamebar"><div><h3>🧑‍🎨 Minecraft Skin Finder</h3><p>Suche einen Java-Spielernamen oder öffne die Bedrock-Gamertag-Suche.</p></div><div class="pill">PNG DOWNLOAD</div></div>
+        <div class="skin-form">
+          <label for="edition">EDITION</label>
+          <select id="edition" class="skin-input"><option value="java">Java Edition</option><option value="bedrock">Bedrock Edition</option></select>
+          <label for="playerName">JAVA NAME / BEDROCK GAMERTAG</label>
+          <input id="playerName" class="skin-input" maxlength="64" placeholder="z. B. Notch oder Gamertag" autocomplete="off">
+          <button class="btn primary" id="skinSearch">⌕ SKIN SUCHEN</button>
+        </div>
+        <div id="skinStatus" class="game-message" aria-live="polite">Wähle eine Edition und gib einen Spielernamen ein.</div>
+        <div id="skinResult" class="skin-result" hidden>
+          <div class="skin-preview-wrap"><img id="skinPreview" alt="Minecraft Skin Vorschau" class="skin-preview"></div>
+          <div class="skin-info"><b id="skinPlayer"></b><small id="skinDetails"></small><a id="skinDownload" class="btn primary skin-download" href="#" target="_blank" rel="noopener">⬇ SKIN ALS PNG</a></div>
+        </div>
+        <div id="bedrockHelp" class="bedrock-help" hidden>
+          <b>Bedrock-Gamertag-Suche</b>
+          <p>Bedrock-Skins sind nicht wie Java-Skins öffentlich für jeden Gamertag abrufbar. Öffne die Gamertag-Suche. Wenn dort ein Skin-Texture-Hash angezeigt wird, kannst du ihn unten einfügen.</p>
+          <a class="btn" id="bedrockLookup" href="https://mcprofiles.me/lookup" target="_blank" rel="noopener">BEDROCK LOOKUP ÖFFNEN ↗</a>
+          <label for="bedrockHash">SKIN TEXTURE HASH (optional)</label>
+          <input id="bedrockHash" class="skin-input" placeholder="Texture-ID / Hash einfügen" autocomplete="off">
+          <button class="btn primary" id="bedrockDownload">⬇ BEDROCK-SKIN DOWNLOAD</button>
+        </div>
+        <p class="hint skin-note">Hinweis: Java-Suche nutzt öffentliche Minecraft-Profilinformationen. Bedrock-Gamertags können nur gefunden werden, wenn der Spieler in der GeyserMC-Datenbank bekannt ist. Diese Seite ist ein Fan-Tool, nicht offiziell von Mojang/Microsoft.</p>
+      </div>
+    </section>
+
+  <footer class="bottom"><div><b>FLAMEFRAGS6565</b> · PERSONAL GAMING HQ</div><div>Made for fun // Runs locally · Skin lookup needs internet</div></footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+let score=0,time=20,playing=false,timer=null,best=0;
+try{best=Number(localStorage.getItem('flame_hq_best')||0)}catch(e){}
+$('best').textContent=best;
+function moveTarget(){const arena=$('arena'),t=$('target');const maxX=Math.max(0,arena.clientWidth-t.offsetWidth),maxY=Math.max(0,arena.clientHeight-t.offsetHeight);t.style.left=(Math.random()*maxX)+'px';t.style.top=(Math.random()*maxY)+'px'}
+function endRun(){playing=false;clearInterval(timer);$('target').style.display='none';$('start').disabled=false;$('start').textContent='↻ NOCHMAL SPIELEN';if(score>best){best=score;$('best').textContent=best;try{localStorage.setItem('flame_hq_best',String(best))}catch(e){}}$('message').textContent='RUN BEENDET! Du hast '+score+' Crystals getroffen. '+(score>=20?'Monster-Reflexe! 🔥':score>=10?'Starker Run! ⚡':'Nächster Versuch wird besser. 💪')}
+$('start').addEventListener('click',()=>{if(playing)return;score=0;time=20;playing=true;$('score').textContent=score;$('time').textContent=time;$('message').textContent='GO GO GO!';$('start').disabled=true;$('start').textContent='RUN LÄUFT…';$('target').style.display='block';moveTarget();timer=setInterval(()=>{time--; $('time').textContent=time;if(time<=0)endRun()},1000)});
+$('target').addEventListener('click',()=>{if(!playing)return;score++;$('score').textContent=score;moveTarget()});
+$('arena').addEventListener('click',e=>{if(e.target===$('arena')&&playing){$('message').textContent='Knapp daneben 😅 Ziel ist der leuchtende Crystal!'}});
+$('reset').addEventListener('click',()=>{clearInterval(timer);playing=false;score=0;time=20;$('score').textContent='0';$('time').textContent='20';$('target').style.display='none';$('start').disabled=false;$('start').textContent='▶ RUN STARTEN';$('message').textContent='Reset erledigt. Neuer Run? 🔥'});
+
+const skinStatus=$('skinStatus'),skinResult=$('skinResult'),bedrockHelp=$('bedrockHelp');
+$('edition').addEventListener('change',()=>{skinResult.hidden=true;bedrockHelp.hidden=$('edition').value!=='bedrock';skinStatus.textContent=$('edition').value==='java'?'Java: Spielernamen eingeben und suchen.':'Bedrock: Gamertag-Lookup öffnen; nicht jeder Gamertag ist öffentlich auffindbar.'});
+$('skinSearch').addEventListener('click',async()=>{
+ const edition=$('edition').value, name=$('playerName').value.trim(); skinResult.hidden=true; bedrockHelp.hidden=edition!=='bedrock';
+ if(!name){skinStatus.textContent='Bitte zuerst einen Namen oder Gamertag eingeben.';return;}
+ if(edition==='bedrock'){
+   $('bedrockLookup').href='https://mcprofiles.me/lookup?query='+encodeURIComponent(name);
+   skinStatus.textContent='Bedrock-Gamertag: Öffne den Lookup. Die öffentliche Datenbank kennt nicht jeden Spieler.';
+   return;
+ }
+ if(!/^[A-Za-z0-9_]{1,16}$/.test(name)){skinStatus.textContent='Java-Namen dürfen 1–16 Zeichen haben (Buchstaben, Zahlen, _).';return;}
+ skinStatus.textContent='Suche Java-Profil…';$('skinSearch').disabled=true;
+ try{
+   // Browser-freundlicher CORS-Endpunkt statt direkter Mojang-API-Aufrufe.
+   const r=await fetch('https://skinrender.dev/api/profile/'+encodeURIComponent(name));
+   if(r.status===404){throw new Error('Kein Java-Profil mit diesem Namen gefunden.');}
+   if(!r.ok)throw new Error('Skin-Dienst antwortet gerade nicht ('+r.status+'). Bitte später erneut versuchen.');
+   const profile=await r.json();
+   if(!profile.skinUrl)throw new Error('Für diesen Spieler wurde kein eigener Skin gefunden.');
+   const skin=profile.skinUrl;
+   $('skinPreview').src=skin;
+   $('skinPlayer').textContent=profile.name||name;
+   $('skinDetails').textContent='Java Edition · '+(profile.model==='slim'?'Alex / Slim':'Steve / Classic');
+   $('skinDownload').href=skin;
+   $('skinDownload').removeAttribute('download');
+   $('skinDownload').textContent='⬇ SKIN-PNG ÖFFNEN';
+   skinResult.hidden=false;
+   skinStatus.textContent='Skin gefunden! Tippe auf „Skin-PNG öffnen“. Im Bild kannst du ihn speichern. 🔥';
+ }catch(e){
+   skinStatus.textContent=(e instanceof TypeError?'Verbindung fehlgeschlagen (CORS/Internet). Prüfe deine Verbindung oder versuche es später erneut.':(e.message||'Fehler bei der Suche. Bitte später erneut versuchen.'));
+ }
+ finally{$('skinSearch').disabled=false;}
+});
+$('bedrockDownload').addEventListener('click',()=>{const hash=$('bedrockHash').value.trim().replace(/^.*\//,'');if(!/^[a-fA-F0-9]{32,64}$/.test(hash)){skinStatus.textContent='Bitte einen gültigen Texture-Hash (32–64 Hex-Zeichen) einfügen.';return;}window.open('https://mcprofiles.me/api/assets/skin?hash='+encodeURIComponent(hash)+'&kind=texture&download=1','_blank','noopener');});
+$('playerName').addEventListener('keydown',e=>{if(e.key==='Enter')$('skinSearch').click()});
+
+function copyName(){const name='FLAMEFRAGS6565';if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(name).then(()=>alert('Gamername kopiert: '+name)).catch(()=>alert(name))}else{alert(name)}}
+</script>
+</body>
+</html>
